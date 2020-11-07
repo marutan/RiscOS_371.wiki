@@ -5,12 +5,14 @@ Braindumping Info as I figure things out
 !Env/!Env4/!EnvJordan environment varaibles
 
 * Locale = Sets LOCALE on the amu_machine command
- Set to UK
+
+Set to UK
 
 * Machine = Sets MACHINE on the amu_machine command
- Morris/Jordan
 
- Used extensively in the Makefiles
+* * Morris/Jordan
+
+* * Used extensively in the Makefiles
  
 
 
