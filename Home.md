@@ -21,9 +21,10 @@ Possibly used to Kernel.s.GetAll to fetch the HdrSrc.hdr.Machine. file
 
 
 * System = Sets SYSTEM on the amu_machine command
- Doesn't appear to be used later in the build, but does match the BuildSys directory
- Morris2 = 2MB Rom RPC
- Morris4 = 4MB Rom RPC
- Jordan  = ????
+
+Doesn't appear to be used later in the build, but does match the BuildSys directory  
+Morris2 = 2MB Rom RPC  
+Morris4 = 4MB Rom RPC  
+Jordan  = ????  
 * ImageSize = 2048k or 4096k
 
