@@ -33,3 +33,8 @@ Jordan  = ????
 3.5+ (and possibly 3.19 help strings can be looked up as token in Resource files rather than being directly baked into the modules. These modules specify a bit in the module help header which will prevent loading of them on risc os 3.10 and 3.11.
 
 In the source there appears to be a choice to use the old style triggered by turning the define International_Help off. 
+
+It appears you can do this by tweaking  
+Export.Hdr.Interface.ModHand  
+and changing the International_Help flag to 0
+
